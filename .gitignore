@@ -6,5 +6,12 @@ android/build/
 android/app/build/
 *.jks
 *.keystore
+*.apk
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
 local.properties
 .DS_Store
