@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">WHV &amp; H-1B 抽签模拟器</string>
+    <string name="title_activity_main">WHV &amp; H-1B 抽签模拟器</string>
+    <string name="package_name">com.zq.visalottery</string>
+    <string name="custom_url_scheme">com.zq.visalottery</string>
+</resources>
