@@ -39,3 +39,7 @@ npm run android:apk
 4. 等待仓库里的 `Deploy GitHub Pages` 工作流完成，即可获得免费网页地址。
 
 项目已经包含 `.github/workflows/deploy-pages.yml`，不需要购买服务器或域名。
+
+## 许可证
+
+本项目采用 [MIT License](LICENSE)。
