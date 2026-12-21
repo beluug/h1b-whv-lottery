@@ -41,4 +41,4 @@ npm run android:apk
 
 ## 许可证
 
-本项目采用 [MIT License](LICENSE)。
+本项目采用 [MIT + NO CLAUDE License](LICENSE)。
